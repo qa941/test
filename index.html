@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Love Letter 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Flowers Canvas -->
+  <canvas id="canvas"></canvas>
+
+  <!-- Fireworks Canvas (ẩn ban đầu) -->
+  <canvas id="fireworks" class="hidden"></canvas>
+
+  <!-- Envelope Opening Section -->
+  <div id="envelope-container">
+    <img id="envelope" src="https://i.imgur.com/aJQK0fG.png">
+    <img id="envelope-open" class="hidden" src="https://i.imgur.com/WC1H0jN.png">
+
+    <div id="letter" class="hidden">
+      <h2>Gửi đến em 💖</h2>
+
+      <p>
+        Đây là bức thư anh muốn gửi cho em...  
+        Cảm ơn em vì đã đến trong cuộc đời này.  
+        Anh có một điều muốn hỏi...  
+      </p>
+
+      <h3>Em đồng ý làm người yêu anh chứ? 💗</h3>
+
+      <div class="btn-group">
+        <button id="yesBtn">Đồng ý 💗</button>
+        <button id="noBtn">Từ chối 😭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div id="thank-popup" class="hidden">
+    <h1>Cảm ơn em 💖</h1>
+    <p>Em đã làm anh rất hạnh phúc!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
